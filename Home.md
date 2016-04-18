@@ -1,5 +1,6 @@
-##Project Description
+![SpdXtra](http://s1.postimg.org/y28xxq473/image_2.jpg)
 
+##Project Description
 
 SPDX is a standard, championed by The Linux Foundation, for describing the contents and, most importantly, licensing information for software products.
 
@@ -15,9 +16,9 @@ SpdXtra is designed to perform tractibly when generating or analyzing SPDX for v
 
 At its core, SpdXtra is a library static (as in "completely stateless") SPDX-specific operations to populate and access a TDB dataset.. It has two top-level classes with static methods:
 
-Read - Return immutable views over specific SPDX elements and to output the datastore to a file.
+`Read` - Return immutable views over specific SPDX elements and to output the datastore to a file.
 
-Write - To generate SPDX-specific inserts and updates to the dataset and apply them in a transactional way. Grouping updates into transactions can ensure atomicity of multiple updates to the same element and improved performance (multiple updates on the same resource can be persisted at once).
+`Write` - To generate SPDX-specific inserts and updates to the dataset and apply them in a transactional way. Grouping updates into transactions can ensure atomicity of multiple updates to the same element and improved performance (multiple updates on the same resource can be persisted at once).
 
 ##Limitations (important!)
 
